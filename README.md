@@ -42,9 +42,8 @@ As in the paper, AFLNet and Nyx-Net are **the authors' re-implementations of the
 
 ## Requirements
 
-- Linux x86-64 (Ubuntu 24.04 recommended), at least 2 cores
-- Docker, root access, and plenty of free disk space
-- Not suitable for Google Colab or Docker Desktop: the artifact needs Docker and changes kernel settings (ASLR, core pattern)
+- Linux x86-64 (Ubuntu 24.04 )
+- Docker, root access and free disk space
 
 ## How to run
 
