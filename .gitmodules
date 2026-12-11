@@ -1,0 +1,3 @@
+[submodule "fizzle-artifact"]
+	path = fizzle-artifact
+	url = https://github.com/determsim/fizzle-artifact
