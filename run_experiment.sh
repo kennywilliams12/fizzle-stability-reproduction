@@ -50,7 +50,19 @@ mkdir -p "$RESULTS"
     echo "kernel=$(uname -r)"
 } > "$RESULTS/setup.txt"
 
+REBUILD_BASE=0
+if [ "$("$ROOT/apply_fixes.sh")" = "changed" ]; then
+    REBUILD_BASE=1
+fi
+echo "rust_toolchain_for_fizzle=$(grep channel "$ROOT/fizzle-artifact/fizzle/rust-toolchain.toml" | cut -d'"' -f2)" >> "$RESULTS/setup.txt"
+
 cd "$BENCH"
+
+if [ "$REBUILD_BASE" = "1" ]; then
+    echo "Build fixes applied: removing old images so they are rebuilt..."
+    for EX in fizzle aflnet preload; do docker rmi -f "$TARGET-libafl-$EX" >/dev/null 2>&1 || true; done
+    docker rmi -f libafl-base >/dev/null 2>&1 || true
+fi
 
 if ! docker image inspect libafl-base >/dev/null 2>&1; then
     echo "[1/3] Building the LibAFL base image (this can take a long time)..."

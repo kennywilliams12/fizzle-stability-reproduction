@@ -27,10 +27,19 @@ def analyse(folder):
     if not os.path.isdir(queue):
         queue = folder
     entries = []
+    keys = ("id", "time", "execs", "unstable", "reached")
     for name in os.listdir(queue):
+        # LibAFL also stores hidden metadata/lock files (".id:...") next to
+        # each test case: skip them and keep only the test cases themselves.
+        if name.startswith("."):
+            continue
         f = parse(name)
-        if "unstable" in f and "reached" in f:
-            entries.append({k: int(f[k]) for k in ("id", "time", "execs", "unstable", "reached")})
+        if not all(k in f for k in keys):
+            continue
+        try:
+            entries.append({k: int(f[k]) for k in keys})
+        except ValueError:
+            continue
     if not entries:
         print(f"{folder}: no queue entries with stability data found")
         return

@@ -21,6 +21,7 @@ This is **not** a fork or a new version of Fizzle. All fuzzing code comes from t
 The artifact is included here as a **git submodule** (`fizzle-artifact/`), pinned to a fixed commit, so its code is referenced, not copied. This repository only adds:
 
 - `run_experiment.sh`: runs a reduced version of the stability experiment;
+- `apply_fixes.sh`: build fixes needed to compile the artifact today (see below);
 - `analyse_stability.py`: extracts stability and speed from the results;
 - `results/`: the results I obtained.
 
@@ -77,6 +78,18 @@ To analyse existing results again:
 ```bash
 python3 analyse_stability.py results/<folder>/fizzle/lightftp results/<folder>/aflnet/lightftp
 ```
+
+## Build fix needed in December 2026
+
+The artifact does not build as-is any more. It compiles Fizzle with the *latest* Rust nightly (`rust-toolchain.toml`: `channel = "nightly"`). Newer nightlies renamed the unstable method `Layout::dangling` to `Layout::dangling_ptr`, so the dependency `embedded-alloc 0.6.0` fails to compile (error `E0599`).
+
+`apply_fixes.sh` (run automatically by `run_experiment.sh`) changes only the build setup, not the fuzzing code:
+
+1. pins the Rust nightly used for Fizzle to `nightly-2025-10-15`, the date of the artifact commit;
+2. tells Cargo to prefer dependency versions compatible with that compiler;
+3. installs this toolchain in the base Docker image.
+
+This is itself a small reproducibility finding: an artifact that depends on a moving toolchain can stop building a few months after its evaluation.
 
 ## How stability is computed
 
