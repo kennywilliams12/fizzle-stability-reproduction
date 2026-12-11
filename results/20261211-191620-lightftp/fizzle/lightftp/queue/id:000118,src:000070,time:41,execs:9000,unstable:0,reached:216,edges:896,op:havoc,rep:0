@@ -1,0 +1,6 @@
+USER ubuntu
+PWD
+PASS ubuntu
+PO
+PO
+MT test

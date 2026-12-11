@@ -1,0 +1,8 @@
+PORT 127,0,0,1,152,193
+USER anonymous
+PASS ubuntu
+S D
+PASS ubuntu
+PORT 127,0,0,1,152,193
+LIST
+QUIT

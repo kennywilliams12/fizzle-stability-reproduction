@@ -1,0 +1,9 @@
+target=lightftp
+duration_s=300
+executors=fizzle aflnet
+cpu=0
+date=2026-12-11T18:39:02+01:00
+artifact_commit=e1104bc52872731d73052b9adb627866dadd261a
+host_cpu=11th Gen Intel(R) Core(TM) i5-1135G7 @ 2.40GHz
+host_cores=8
+kernel=6.18.58.1-microsoft-standard-WSL2

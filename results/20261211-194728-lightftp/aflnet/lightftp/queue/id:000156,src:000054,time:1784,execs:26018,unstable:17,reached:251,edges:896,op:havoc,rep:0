@@ -1,0 +1,7 @@
+USER anonymous
+PASS ubuntu
+S
+PORT 127,0,0,1,152,193
+S
+QUIT
+LISTQUIT

@@ -1,0 +1,9 @@
+USER ubuntu
+PASS ubuntu
+LIST
+‡‡‡‡‡‡‡ÿeö
+LIST
+QUIT
+‡‡‡‡‡‡‡ÿeö
+MT tesLISTt
+QUIT

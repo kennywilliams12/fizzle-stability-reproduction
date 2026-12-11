@@ -1,0 +1,4 @@
+USER anonymous
+PASS ubuntu
+PORT 127,0,2222222220,1,127152,193
+ST

@@ -1,0 +1,9 @@
+USER ubuntu
+PASS ubuntu
+LIST
+PWD
+PORT 127,0,0,1,132,209
+SYST
+MKD tes
+QKI:ее
+E

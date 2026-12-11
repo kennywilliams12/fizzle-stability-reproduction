@@ -1,0 +1,12 @@
+USER ubuntu
+PASS ubuntuLP
+PASS ubuntu
+PASS ubuntu
+SYST
+PASS ubuntu
+QKI:ее
+LPASS 
+MKD iijiMKDIiht
+
+PORT 127,0,0,1,132,209
+PASS ubuntu

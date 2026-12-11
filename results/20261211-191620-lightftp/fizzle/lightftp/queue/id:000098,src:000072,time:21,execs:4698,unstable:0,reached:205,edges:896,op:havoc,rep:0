@@ -1,0 +1,10 @@
+USER ubuntu
+PWDu
+PASS ubuntu
+PORT 12WD
+L uTUI
+
+L uTUI
+
+MT test
+QUIT

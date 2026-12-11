@@ -1,0 +1,9 @@
+PORT u12WD
+USER ubuntu
+PWD
+PASS ubuntu
+PORT u12WD
+PORT u12WD
+LIST
+MT test
+QUIT

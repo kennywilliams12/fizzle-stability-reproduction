@@ -1,0 +1,10 @@
+LI
+T
+USER ubuntu
+PASS ubuntuST
+PWD
+PORT 127,1,13ST
+LI
+T
+MKD test
+QUIT

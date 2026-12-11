@@ -1,0 +1,8 @@
+USERPORT 127,0,t
+USER ubuntu
+PASS ubuntu
+R u
+MKD t
+MKD tt
+PORT 127,0,t
+M  ßONOOO ßO€OO

@@ -1,0 +1,13 @@
+USER anonymous
+PASS ubuntu
+1D
+1D
+PASS ubuntu
+1D
+PORT 127,0,0,1,152,193
+
+T
+1D
+LIST
+
+T

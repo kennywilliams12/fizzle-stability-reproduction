@@ -1,0 +1,39 @@
+
+== /home/gayak/fizzle-stability-reproduction/results/20261211-194728-lightftp/aflnet/lightftp
+  queue entries     : 181
+  edges reached     : 253
+  unstable edges    : 20
+  stability         : 92.1 %
+  executions / s    : 14.6  (at last queue entry, t = 3568 s)
+  stability over time (every ~10% of the queue):
+    t =      0 s   reached =    145   unstable =     0   stability = 100.0 %
+    t =      5 s   reached =    170   unstable =     0   stability = 100.0 %
+    t =     28 s   reached =    186   unstable =     0   stability = 100.0 %
+    t =     74 s   reached =    204   unstable =     0   stability = 100.0 %
+    t =    151 s   reached =    208   unstable =     0   stability = 100.0 %
+    t =    260 s   reached =    218   unstable =     0   stability = 100.0 %
+    t =    428 s   reached =    223   unstable =     0   stability = 100.0 %
+    t =    853 s   reached =    238   unstable =     0   stability = 100.0 %
+    t =   1545 s   reached =    247   unstable =    17   stability =  93.1 %
+    t =   2036 s   reached =    253   unstable =    17   stability =  93.3 %
+    t =   3568 s   reached =    253   unstable =    20   stability =  92.1 %
+
+== /home/gayak/fizzle-stability-reproduction/results/20261211-194728-lightftp/fizzle/lightftp
+  queue entries     : 368
+  edges reached     : 299
+  unstable edges    : 0
+  stability         : 100.0 %
+  executions / s    : 238.5  (at last queue entry, t = 3593 s)
+  stability over time (every ~10% of the queue):
+    t =      0 s   reached =    118   unstable =     0   stability = 100.0 %
+    t =      1 s   reached =    162   unstable =     0   stability = 100.0 %
+    t =      6 s   reached =    180   unstable =     0   stability = 100.0 %
+    t =     20 s   reached =    208   unstable =     0   stability = 100.0 %
+    t =     62 s   reached =    235   unstable =     0   stability = 100.0 %
+    t =    133 s   reached =    242   unstable =     0   stability = 100.0 %
+    t =    351 s   reached =    254   unstable =     0   stability = 100.0 %
+    t =    697 s   reached =    277   unstable =     0   stability = 100.0 %
+    t =   1163 s   reached =    282   unstable =     0   stability = 100.0 %
+    t =   1854 s   reached =    292   unstable =     0   stability = 100.0 %
+    t =   3200 s   reached =    295   unstable =     0   stability = 100.0 %
+/home/gayak/fizzle-stability-reproduction/results/20261211-194728-lightftp/preload/lightftp: no queue entries with stability data found

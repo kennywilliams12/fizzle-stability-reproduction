@@ -1,0 +1,6 @@
+USER anotu
+SYST
+PWD
+PORT 127,0,0,1,152,193
+USER anonymous
+QUIT

@@ -1,0 +1,6 @@
+USER anonymous
+PWD
+PASS ubuntu
+PORT 127,0
+QWD
+PWD

@@ -1,0 +1,7 @@
+USER ubuntu
+MKD test
+S
+PORT 127,0,0,1,132,209
+LIST
+PASS ubuntu
+QUIT

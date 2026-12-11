@@ -1,0 +1,11 @@
+USER anonymous
+PASS ubuntu
+USER anonymous
+PWD
+PASS ub
+untu
+PORT 127,0,0,1,152,193
+PASS ub
+untu
+LISTWD
+QUIT

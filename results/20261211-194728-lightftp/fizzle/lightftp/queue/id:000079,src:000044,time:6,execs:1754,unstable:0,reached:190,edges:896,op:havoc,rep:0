@@ -1,0 +1,6 @@
+USER anonymous
+PASS ubuntu
+T
+PWD
+PORT 12
+

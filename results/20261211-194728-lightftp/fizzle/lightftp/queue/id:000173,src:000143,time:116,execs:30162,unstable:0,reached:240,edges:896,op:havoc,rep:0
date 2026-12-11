@@ -1,0 +1,7 @@
+USER ubuntu
+PASS ubuntu
+R POR
+R POR
+PORT 127,0,0,1,132,209
+LIST
+MKD t

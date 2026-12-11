@@ -1,0 +1,9 @@
+USER anonymous
+PASS ubuntu
+TPWD
+PORT 12793
+PORT 127,0,0,1,152,193
+LÍ=UI
+
+UIT
+PORT 12793

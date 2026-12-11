@@ -1,0 +1,8 @@
+LIST
+PASS ubuntu
+USER ubuntu
+PWD
+LIST
+PORT 127,0,0,1,132,209
+PWD
+MKD test7,0,0,1,132,209

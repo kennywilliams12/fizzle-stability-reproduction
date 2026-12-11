@@ -1,0 +1,9 @@
+USER ubuntu
+PASS ubuntu
+LST
+SYSM
+PORT 127,0,0,1,132,209
+LST
+MK
+MK
+PORT un127,0,0,1,132,209

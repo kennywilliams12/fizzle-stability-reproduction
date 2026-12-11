@@ -1,0 +1,11 @@
+PASS ubunymousntu
+USER anonymous
+PASS ubuntu
+T aaaaaaaaubuntu
+PORT 127M
+>,0,1,152,<93
+
+LIST
+T aaaaaaaa3aÿÿaè
+T aaaaaaaa3aÿÿaè
+QUITs

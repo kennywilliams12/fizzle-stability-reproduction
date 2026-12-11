@@ -1,0 +1,10 @@
+USER ubuntu
+PWD
+LIST
+PASS ubuntu
+PORT 12WD
+LIST
+MT test
+QUI
+T
+PORT 12WD

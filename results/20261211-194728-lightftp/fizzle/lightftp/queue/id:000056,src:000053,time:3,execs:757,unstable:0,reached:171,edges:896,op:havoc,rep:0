@@ -1,0 +1,6 @@
+USER anonymous
+PASS ubuntu
+1D
+PORT 127,0,0,
+LIS
+

@@ -1,0 +1,8 @@
+USER ubuntu
+PASS ubuntu
+S
+PWD
+D test
+PWD
+WDT
+D test

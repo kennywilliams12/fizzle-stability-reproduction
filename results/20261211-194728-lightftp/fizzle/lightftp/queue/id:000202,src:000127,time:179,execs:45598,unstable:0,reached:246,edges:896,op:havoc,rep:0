@@ -1,0 +1,7 @@
+USER ubuntu
+PASS ubuntu
+SYSM
+MK
+ 127,0,0,1,132,209
+LIST
+MK

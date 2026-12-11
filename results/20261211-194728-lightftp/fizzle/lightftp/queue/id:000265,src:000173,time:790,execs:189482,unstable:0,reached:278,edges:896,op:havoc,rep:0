@@ -1,0 +1,9 @@
+USER ubuntu
+MKD t
+PASS ubuntu
+R POR
+R POR
+R POR
+PORT R
+LIST
+MKD t

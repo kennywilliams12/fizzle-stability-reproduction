@@ -1,0 +1,9 @@
+USER ubuntu
+PASS ubuntu
+MKD test
+SYST
+MKD test
+MKD testS
+
+PASS ubuntu
+MKD test

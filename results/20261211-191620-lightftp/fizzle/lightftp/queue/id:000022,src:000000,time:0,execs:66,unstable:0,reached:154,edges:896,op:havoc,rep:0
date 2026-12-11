@@ -1,0 +1,9 @@
+USER ubuntu
+PASS ubuntu
+LIST
+PORT 127,0,0,1,132,209
+PWD
+PORT 1
+SYST
+MKD test
+QUIT

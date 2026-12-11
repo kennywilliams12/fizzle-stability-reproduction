@@ -1,0 +1,8 @@
+USER ubuntu
+PASS ubuntu
+SD
+PORT 127,0,0,1,132,209
+LIST
+MKD test
+AUT”Ô	
+LIST

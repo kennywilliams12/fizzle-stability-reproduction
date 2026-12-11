@@ -1,0 +1,9 @@
+USER anonymous
+PASS ubuntu
+SYST
+SYST
+PORT 127,0,0,1,152,193
+PWD
+LIST
+USER anonymous
+QUIT
