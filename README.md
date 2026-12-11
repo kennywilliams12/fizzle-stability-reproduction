@@ -103,13 +103,23 @@ where `reached` is the number of coverage edges reached so far and `unstable` th
 
 ## Results
 
+One-hour campaigns on LightFTP, 11 December 2026, one CPU core each, Windows laptop with Ubuntu under WSL2
+(raw data: `results/20261211-194728-lightftp/`).
+
 | Executor | Edges reached | Unstable edges | Stability | Exec/s |
 |---|---|---|---|---|
-| Fizzle | | | | |
-| AFLNet (LibAFL) | | | | |
-| Nyx-Net preload (LibAFL), optional | | | | |
+| Fizzle | 299 | 0 | **100.0 %** | **238.5** |
+| AFLNet (LibAFL) | 253 | 20 | 92.1 % | 14.6 |
+| Nyx-Net preload (LibAFL) | – | – | could not start | – |
 
-*To be filled in after running the experiment. Compare with Figures 3 and 8 of the paper.*
+Observations:
+
+- **Fizzle stays at 100 % stability for the whole hour**, which confirms the paper's claim on this server.
+- **AFLNet's instability grows with time**: its first unstable edges appear only after about 25 minutes (9 unstable edges after 5 minutes in a test run, 20 after one hour). Short campaigns therefore underestimate instability.
+- **Fizzle is about 16 times faster** than the AFLNet executor, consistent with Figure 8 of the paper.
+- **The LibAFL AFLNet executor is much more stable than the original AFLNet in Figure 3 of the paper** (about 27 % on LightFTP). Figure 3 measures the complete original tools, while the rest of the paper compares re-implemented executors.
+- **The Nyx-Net executor could not be started.** The forkserver fails with `Could not read from st pipe. Expected 4 bytes, got 0 bytes`. The preloaded library (`preload_fuzzer/src/ld_preload_fuzz.c`) only activates for a program whose `argv[0]` is `./target_executable`; otherwise it lets the program run but still calls `system()` from its `getenv` hook, which starts a chain of `sh` processes and ends in a segmentation fault. Running the server as `./target_executable` did not fix the forkserver error.
+- Edge counts are **not** compared between executors: as the paper explains (Section 5.3), the executors do not record coverage at the same moments.
 
 ## Limitations
 
